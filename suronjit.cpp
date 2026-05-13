@@ -4,5 +4,5 @@ int main(){
     int i;
     cin>>i;
     cout<<i;
-    cout<<"OK"<<endl;
+    cout<<"OK";
 }
